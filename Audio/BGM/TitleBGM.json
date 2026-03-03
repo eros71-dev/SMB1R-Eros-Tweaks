@@ -1,0 +1,23 @@
+{
+	"variations": {
+		"SMB1": {
+			"source": "TitleSMB.mp3"
+		},
+		"SMBLL": {
+			"choices": [
+				{
+					"source": "TitleSMBLL.bgm"
+				},
+				{
+					"source": "TitleSMBLL_e1m1.bgm"
+				}
+			]
+		},
+		"SMBS": {
+			"source": "TitleSMBS.mp3"
+		},
+		"SMBANN": {
+			"source": "TitleANN.mp3"
+		}
+	}
+}

@@ -1,0 +1,12 @@
+{
+	"variations": {
+		"choices": [
+			{
+				"source": "DiscoToadOverlay.png"
+			},
+			{
+				"source": "DiscoToadOverlay_HUH.png"
+			}
+		]
+	}
+}

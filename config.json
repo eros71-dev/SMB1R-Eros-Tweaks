@@ -1,0 +1,26 @@
+{
+	"options": {
+		"Mario's Look": "Edited",
+		"Luigi's Look": "Edited",
+		"Mushroom Colors": "Modern",
+		"Snow BGM": "NES Remix"
+	},
+	"value_keys": {
+		"Mario's Look": [
+			"Original",
+			"Edited"
+		],
+		"Luigi's Look": [
+			"Original",
+			"Edited"
+		],
+		"Mushroom Colors": [
+			"Original",
+			"Modern"
+		],
+		"Snow BGM": [
+			"Remastered",
+			"NES Remix"
+		]
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"variations": {
+		"default": {
+			"config:Snow BGM": {
+				"Remastered": {
+					"source": "Snow.bgm"
+				},
+				"NES Remix": {
+					"source": "Snow_NESRemix.bgm"
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,10 @@
+{
+    "Normal": {
+        "source": "Snow_NESRemix.mp3",
+        "loop": 41.979
+    },
+    "Hurry": {
+        "source": "SnowHurry_NESRemix.mp3",
+        "loop": 34.47
+    }
+}
