@@ -248,6 +248,9 @@
 			},
 			"Edited": {
 				"source": "FireEdit.png"
+			},
+			"Edited (White gloves)": {
+				"source": "FireEditGloves.png"
 			}
 		}
 	}

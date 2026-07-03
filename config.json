@@ -2,17 +2,19 @@
 	"options": {
 		"Mario's Look": "Edited",
 		"Luigi's Look": "Edited",
-		"Mushroom Colors": "Modern",
+		"Mushroom Colors": "Original",
 		"Snow BGM": "NES Remix"
 	},
 	"value_keys": {
 		"Mario's Look": [
 			"Original",
-			"Edited"
+			"Edited",
+			"Edited (White gloves)"
 		],
 		"Luigi's Look": [
 			"Original",
-			"Edited"
+			"Edited",
+			"Edited (White gloves)"
 		],
 		"Mushroom Colors": [
 			"Original",

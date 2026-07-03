@@ -206,6 +206,9 @@
 				},
 				"Edited": {
 					"source": "BigEdit.png"
+				},
+				"Edited (White gloves)": {
+					"source": "BigEditGloves.png"
 				}
 			},
 			"rect": [
